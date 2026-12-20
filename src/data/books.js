@@ -14,6 +14,7 @@ export const genres = [
   { id: 'social-science', label: 'Social Science', color: '#c98500' },
   { id: 'science', label: 'Science', color: '#d55181' },
   { id: 'history', label: 'History', color: '#9085e9' },
+  { id: 'literary-criticism', label: 'Literary Criticism', color: '#008300' },
 ];
 
 export const books = {
@@ -44,6 +45,13 @@ export const books = {
     { title: 'A Culture of Growth', author: 'Joel Mokyr', genre: 'history' },
     { title: 'Thus Spoke Zarathustra', author: 'Friedrich Nietzsche', genre: 'philosophy' },
     { title: 'The Free World: Art and Thought in the Cold War', author: 'Louis Menand', genre: 'history' },
+    { title: 'On the Basis of Morality', author: 'Arthur Schopenhauer', genre: 'philosophy' },
+    { title: 'Modern Man in Search of a Soul', author: 'Carl Jung', genre: 'psychology' },
+    { title: 'Beyond Good and Evil', author: 'Friedrich Nietzsche', genre: 'philosophy' },
+    { title: 'Essays and Aphorisms', author: 'Arthur Schopenhauer', genre: 'philosophy' },
+    { title: 'Scenes of Nature, Signs of Men: Essays on 19th and 20th Century American Literature', author: 'Tony Tanner', genre: 'literary-criticism' },
+    { title: 'The Long Summer: How Climate Changed Civilization', author: 'Brian Fagan', genre: 'history' },
+    { title: 'Three Reformers: Luther, Descartes, Rousseau', author: 'Jacques Maritain', genre: 'philosophy' },
   ],
   'books-2025': [
     { title: 'The Lessons of History', author: 'Will and Ariel Durant', genre: 'history' },
